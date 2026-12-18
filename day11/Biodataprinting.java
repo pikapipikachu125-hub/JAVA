@@ -7,7 +7,7 @@ public class Biodataprinting {
         System.out.print(" at "+college);
         System.out.print(".I am from "+city);
         System.out.print(".My hobbies are "+hobbies);
-        System.out.print(".And my age is "+age);
+     System.out.print(".And my age is "+age);
         
     }
     public static void main(String[] args) {
@@ -29,4 +29,11 @@ public class Biodataprinting {
 
     }
     
-}
+}// method 2
+
+
+    
+
+
+    
+
