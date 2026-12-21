@@ -35,7 +35,7 @@ public class method {
     static void multiple(int m){
         for (int i=1;i<=10;i++){
             System.out.println(m+"X"+i+" = "+(m*i));
-        } 
+        }
     }
     static void even(){
         for (int i=1;i<=50;i++){
