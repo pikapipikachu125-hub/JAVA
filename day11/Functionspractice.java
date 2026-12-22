@@ -30,6 +30,7 @@ public class Functionspractice {
         even(1,50);
         System.out.println();
         square(1,10);      
+        in.close();
     }
     
 }

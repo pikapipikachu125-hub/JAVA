@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        ".",
+        "day01"
+    ],
+    "java.project.referencedLibraries": []
+}

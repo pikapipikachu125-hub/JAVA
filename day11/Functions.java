@@ -1,5 +1,5 @@
 package day11;
-
+//import java.util.*;
 public class Functions {
     static void welcome(){  //static because we need to call this functions without creating an object
         System.out.println("Welcome to java");
@@ -17,7 +17,7 @@ public class Functions {
     
 }// method 2
 
-public class method {
+/*public class Functions {
     static void welcome(){
         System.out.println("Welcome to Java");
     }
@@ -62,5 +62,5 @@ public class method {
     even();
         square();
     }
-}
+}*/
 
