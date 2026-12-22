@@ -36,7 +36,7 @@ public class Banking {
     // Main Method
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Scanner sc= new Scanner(System.in);
 
         Banking obj = new Banking();
 

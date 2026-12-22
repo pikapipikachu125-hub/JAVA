@@ -1,5 +1,4 @@
 package day12;
-
 public class arraypassing {
 static void display(int[] arr) {
     for (int i =0;i<arr.length;i++){
@@ -91,7 +90,7 @@ static int search(int a[]) {
         else{
             high =mid-1;
         }return high;
-    }
+    } return 0;
 }
 
 
